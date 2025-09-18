@@ -1,0 +1,54 @@
+
+html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+}
+
+:root {
+  --bg: #0b1020;
+  --panel: #121a2f;
+  --text: #e6eefc;
+  --muted: #98a5c6;
+  --primary: #5b8def;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  background: linear-gradient(120deg, #0b1020, #0e1530);
+  color: var(--text);
+}
+
+.container { max-width: 960px; margin: 0 auto; padding: 24px; }
+.site-header nav { display: flex; gap: 16px; align-items: center; }
+.site-header a { color: var(--text); text-decoration: none; padding: 8px 12px; border-radius: 6px; }
+.site-header a:hover { background: rgba(255,255,255,0.06); }
+.site-header .spacer { flex: 1; }
+
+.header {
+      padding: 20px 0;
+}
+
+.body {
+      margin-top: -200px; /* pulls body closer to header */
+}
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+article { background: var(--panel); padding: 16px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.2); }
+button, .link { background: var(--primary); border: 0; color: white; padding: 8px 12px; border-radius: 8px; cursor: pointer; }
+button.link { background: transparent; color: var(--text); }
+input, textarea { width: 100%; margin: 6px 0; padding: 10px 12px; border-radius: 8px; border: 1px solid #223052; background: #0f162a; color: var(--text); }
+h1 { font-size: 32px; margin: 16px 0; }
+
+.hello{
+  font-size: 25px;
+}
+
+.footer {
+      padding: 20px 0;
+}
+
+h1 {
+  font-size: 45px;
+      margin: 0;
+}
